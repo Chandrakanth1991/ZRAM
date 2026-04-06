@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for Insurance'
+define service ZSD_Insurance {
+  expose ZCV_Insurance;
+}

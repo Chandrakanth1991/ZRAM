@@ -1,0 +1,35 @@
+@Metadata.layer: #CORE
+
+@UI: { 
+  
+     headerInfo: { typeName: 'Insurance Details' ,
+     
+                 title: { type: #STANDARD, label:'Insurance Details', value: 'insurance_sno' }          
+                 }
+
+     }
+
+annotate view ZCV_Insurance
+    with 
+{
+
+   @UI.facet: [ { 
+                 id: 'Insurance', 
+                 purpose: #STANDARD,
+                 type: #IDENTIFICATION_REFERENCE,
+                 label:'Insurance',
+                 position: 10
+   
+              } ]
+
+
+   @UI: { identification: [ { position: 1, label: 'Insurance_No' } ] }
+    insurance_sno;
+    
+    @UI: { 
+            identification: [ { position: 20, label: 'Insurance_No' } ],
+            lineItem: [{ position: 20  }],
+            selectionField: [{ position: 20  }]
+         }
+    policy_package;
+}

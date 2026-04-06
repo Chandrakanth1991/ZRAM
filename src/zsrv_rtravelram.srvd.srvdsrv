@@ -1,0 +1,4 @@
+@EndUserText.label: 'Travel'
+define service ZSRV_RTRAVELRAM {
+  expose ZC_Travel_Ram2;
+}
